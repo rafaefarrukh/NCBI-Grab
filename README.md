@@ -46,4 +46,4 @@ Download large number of DNA sequences from NCBI with internet connectivity issu
 - does not account for data usage, only connectivity strength.
 - only for viral sequences.
 - some solutions are highly situation specific.
-- - kind of jank.
+- kind of jank.
